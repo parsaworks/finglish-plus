@@ -1,19 +1,21 @@
 # Finglish Plus — فینگلیش پلاس
 
-A comprehensive offline Finglish (also known as Pinglish or Persian transliteration) to Persian dictionary for GoldenDict and GoldenDict-ng.
+A comprehensive, free, offline Finglish (also known as Pinglish or Persian transliteration) to Persian dictionary for GoldenDict and GoldenDict-ng.
 
-Finglish Plus allows users to find Persian words and compound phrases by typing them using the Latin alphabet, without requiring a Persian keyboard or following a strict transliteration standard.
+Finglish Plus allows users to find Persian words, compound phrases and everyday conversational expressions by typing them using the Latin alphabet, without requiring a Persian keyboard or following a strict transliteration standard.
 
 ## Features
 
-- **1,858,623** searchable Finglish spellings
-- **194,447** dictionary articles
-- **78,871** additional multi-word entries
+- **1,858,860** searchable Finglish spellings
+- **194,520** dictionary articles
+- Extensive compound-word and phrase support
 - Multiple alternative spellings and transliterations
-- Extensive support for compound words and phrases
+- Support for formal and conversational Persian
+- Expandable related words and phrases
 - No duplicate Finglish headwords
 - Fully offline operation
 - Optimised and compressed MDX format
+- Free to download and use
 
 ## Examples
 
@@ -26,55 +28,85 @@ Finglish Plus allows users to find Persian words and compound phrases by typing 
 | doost / dust | دوست |
 | dast keshidan | دست کشیدن |
 | zendegi | زندگی |
+| barkat | برکت |
+| khodafez | خداحافظ |
+| mikham | می‌خواهم |
+| khoone | خانه |
+| merci | مرسی |
+| nemidunam | نمی‌دانم |
 
 ## Download
 
-The dictionary will be available in the Releases section of this repository.
+[Download the latest release](https://github.com/gituser8/finglish-plus/releases/latest)
+
+| File | Purpose |
+|---|---|
+| Finglish-Plus.mdx (20.17 MB) | Ready-to-use dictionary |
+| Finglish-Plus.csv.zip (18.90 MB) | Optional editable dataset for developers and researchers |
+
+**For normal dictionary use, download only Finglish-Plus.mdx.**
+
+The CSV ZIP file is not required for installation or everyday use.
 
 ## Installation
 
-1. Download and install [GoldenDict-ng](https://github.com/xiaoyifang/goldendict-ng).
-2. Download the Finglish Plus MDX dictionary.
-3. Place the dictionary in your preferred dictionaries folder.
+1. Download and install [GoldenDict-ng](https://github.com/xiaoyifang/goldendict-ng) if you do not already have GoldenDict.
+2. Download Finglish-Plus.mdx.
+3. Place the MDX file in your dictionaries folder.
 4. Open GoldenDict and navigate to Sources → Files.
-5. Add the dictionary folder and rescan.
+5. Add the dictionary folder if necessary and rescan.
 6. Start searching in Finglish.
 
 ## Technical Specifications
 
 | Specification | Details |
 |---|---|
-| Source language | Finglish |
+| Version | 1.0.0 |
+| Source language | Finglish (Pinglish) |
 | Target language | Persian (Farsi) |
 | Dictionary format | MDX 2.0 |
-| File size | Approximately 20.2 MB |
-| Searchable spellings | 1,858,623 |
-| Dictionary articles | 194,447 |
+| MDX file size | 20.17 MB |
+| Searchable spellings | 1,858,860 |
+| Dictionary articles | 194,520 |
+| Editable dataset | UTF-8 CSV |
 | Internet required | No |
 
 ## Development
 
-Finglish Plus substantially expands and restructures existing Persian lexical resources through automated transliteration generation, compound-word expansion, alternative spelling generation, deduplication and dictionary compression.
+Finglish Plus substantially expands and restructures existing Persian lexical resources through:
 
-As Finglish has no universally accepted spelling standard, the project aims to accommodate different transliteration preferences rather than enforce a single convention.
+- Automated transliteration generation
+- Compound-word and phrase expansion
+- Alternative spelling generation
+- Conversational Persian vocabulary
+- Targeted spelling and pronunciation corrections
+- Deduplication and dictionary compression
 
-Automatically generated transliterations may occasionally contain pronunciation inaccuracies.
+As Finglish has no universally accepted spelling standard, the project accommodates different transliteration preferences rather than enforcing a single convention.
+
+Development prioritises useful, natural spelling variations over unnecessary dictionary expansion.
+
+Automatically generated transliterations may occasionally contain inaccuracies.
 
 ## Sources and Acknowledgements
 
 This project acknowledges the following linguistic resources:
 
-- Kaamel-Dict — Persian vocabulary and pronunciation data
-- Aryanpour Dictionary — vocabulary and compound words
+- [Kaamel-Dict](https://huggingface.co/datasets/MahtaFetrat/KaamelDict)
+- Aryanpour Dictionary (فرهنگ آریانپور)
 - Dehkhoda Dictionary (لغت‌نامه دهخدا)
 - Amid Dictionary (فرهنگ عمید)
 
-Finglish Plus is an independently maintained expansion and is not officially affiliated with these projects or their publishers.
+Finglish Plus is an independently maintained project and is not officially affiliated with these resources or their publishers.
 
 ## Contributions
 
-Suggestions, corrections, missing words and alternative transliterations are welcome through the Issues section of this repository.
+Suggestions, corrections, missing vocabulary and alternative spellings are welcome through the [Issues](https://github.com/gituser8/finglish-plus/issues) section.
+
+If you find this dictionary useful, consider giving the repository a star and sharing it with others.
 
 ## Licence
 
-The project is intended to be freely available. Applicable upstream licences and copyright notices are retained. Kaamel-Dict declares a GNU GPL licence; the precise version and remaining source licensing terms are being reviewed.
+Finglish Plus is freely available under the GNU General Public License v3.0, subject to applicable upstream rights and licensing terms.
+
+See the [LICENSE](LICENSE) file for details.
