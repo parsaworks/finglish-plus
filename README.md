@@ -38,7 +38,7 @@ Finglish Plus allows users to find Persian words, compound phrases and everyday 
 
 ## Download
 
-[Download the latest release](https://github.com/gituser8/finglish-plus/releases/latest)
+[Download the latest release](https://github.com/parsaworks/finglish-plus/releases/latest)
 
 | File | Purpose |
 |---|---|
@@ -102,7 +102,7 @@ Finglish Plus is an independently maintained project and is not officially affil
 
 ## Contributions
 
-Suggestions, corrections, missing vocabulary and alternative spellings are welcome through the [Issues](https://github.com/gituser8/finglish-plus/issues) section.
+Suggestions, corrections, missing vocabulary and alternative spellings are welcome through the [Issues](https://github.com/parsaworks/finglish-plus/issues) section.
 
 If you find this dictionary useful, consider giving the repository a star and sharing it with others.
 
