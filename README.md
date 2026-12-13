@@ -49,7 +49,7 @@ The CSV ZIP file is not required for installation or everyday use.
 ## Installation
 
 1. Download and install [GoldenDict-ng](https://github.com/xiaoyifang/goldendict-ng) if you do not already have GoldenDict.
-2. Download Finglish-Plus.mdx.
+2. Download Finglish-Plus.mdx from the Assets section of the latest release.
 3. Place the MDX file in your dictionaries folder.
 4. Open GoldenDict and navigate to Sources → Files.
 5. Add the dictionary folder if necessary and rescan.
