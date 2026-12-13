@@ -3,6 +3,11 @@
 A comprehensive, free, offline Finglish (also known as Pinglish or Persian transliteration) to Persian dictionary for GoldenDict and GoldenDict-ng.
 
 Finglish Plus allows users to find Persian words, compound phrases and everyday conversational expressions by typing them using the Latin alphabet, without requiring a Persian keyboard or following a strict transliteration standard.
+## معرفی
+
+فینگلیش پلاس یک فرهنگ لغت رایگان و آفلاین برای تبدیل فینگلیش (پینگلیش) به فارسی است که از بیش از ۱٫۸۵ میلیون حالت نوشتاری، واژه‌های مرکب و اصطلاحات محاوره‌ای پشتیبانی می‌کند.
+
+این دیکشنری برای استفاده در GoldenDict طراحی شده است.
 
 ## Features
 
