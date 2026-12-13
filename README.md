@@ -61,7 +61,7 @@ The CSV ZIP file is not required for installation or everyday use.
 |---|---|
 | Version | 1.0.0 |
 | Source language | Finglish (Pinglish) |
-| Target language | Persian (Farsi) |
+| Target language | Persian (Farsi — فارسی) |
 | Dictionary format | MDX 2.0 |
 | MDX file size | 20.17 MB |
 | Searchable spellings | 1,858,860 |
