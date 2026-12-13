@@ -6,8 +6,6 @@ Finglish Plus allows users to find Persian words, compound phrases and everyday 
 
 ## Features
 
-## Features
-
 - 1,858,860 searchable Finglish spellings
 - 194,520 dictionary articles
 - Extensive vocabulary, including compound words and phrases
